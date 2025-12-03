@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMD/CDT8xIzQCE/zUDAp/aUfK+E/Fw54dO52q5B0h6f3E1r6B8gB6wL7R6XjB2+g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="icon" href="dirnex.JPG" type="image/x-icon">
+<title>NSC Engineering - Nos Services</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+        line-height: 1.6; 
+        color: #333; 
+        padding-top: 80px; 
+        background-color: #1e413b;
+    }
+    a { text-decoration: none; color: inherit;   
+    }
+    .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 0;
+    }
+    header { background-color: #1a1a1a; color: white; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);        
+    }
+.services-hero {
+        background-color: #2c3e50;
+        color: white;
+        padding: 80px 20px;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+    .services-hero h1 {
+        font-size: 3em;
+        color: #f39c12;
+        margin-bottom: 10px;
+    }
+    .services-hero p {
+        font-size: 1.1em;
+        max-width: 800px;
+        margin: auto;
+    }
+    .service-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        padding: 0 0 60px 0;
+    }
+    .service-card {
+        background-color: white;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        text-align: left;
+        transition: transform 0.3s, box-shadow 0.3s;
+        border-top: 5px solid #1a1a1a;
+    }
+    .service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    }
+    .service-card h2 {
+        font-size: 1.8em;
+        color: #1a1a1a;
+        margin-bottom: 15px;
+        display: flex;
+        align-items: center;
+    }
+    .service-card h2 i {
+        color: #f39c12;
+        margin-right: 15px;
+        font-size: 1.2em;
+    }
+    .service-card p {
+        margin-bottom: 15px;
+        color: #555;
+    }
+    .service-card ul {
+        list-style: none;
+        padding-left: 0;
+        margin-top: 15px;
+    }
+    .service-card ul li {
+        margin-bottom: 8px;
+        position: relative;
+        padding-left: 20px;
+    }
+    .service-card ul li::before {
+        content: '\f00c';
+        font-family: 'Font Awesome 6 Free';
+        font-weight: 900;
+        color: #f39c12;
+        position: absolute;
+        left: 0;
+    }
+
+    /* ------------------------------------------------ */
+    /* --- FOOTER (Styles non modifiés ici) - */
+    /* ------------------------------------------------ */
+    footer { background-color: #1a1a1a; color: #ddd; padding: 40px 0 20px 0; font-size: 0.9em; }
+    footer .container { align-items: flex-start; flex-wrap: wrap; }
+    .footer-columns { display: flex; justify-content: space-between; gap: 30px; width: 100%; margin-bottom: 30px; }
+    .footer-col { flex: 1; min-width: 180px; }
+    .footer-col h3 { color: #f39c12; font-size: 1.2em; margin-bottom: 15px; text-transform: uppercase; border-bottom: 2px solid #333; padding-bottom: 5px; }
+    .footer-col ul { list-style: none; padding: 0; }
+    .footer-col ul li { margin-bottom: 10px; }
+    .footer-col a { color: #ccc; transition: color 0.3s; }
+    .footer-col a:hover { color: #f39c12; }
+    .contact-info p { margin-bottom: 10px; display: flex; align-items: center; }
+    .contact-info i { margin-right: 10px; color: #f39c12; }
+    .social-links { margin-top: 15px; display: flex; gap: 15px; }
+    .social-links a { color: white; font-size: 1.5em; transition: color 0.3s; }
+    .social-links a:hover { color: #f39c12; }
+    .footer-bottom { text-align: center; width: 100%; padding-top: 20px; border-top: 1px solid #333; color: #999; }
+
+    /* --- Media Queries --- */
+    @media (max-width: 768px) {
+        .burger { display: flex; }
+        nav ul {
+            display: none; flex-direction: column; position: absolute; top: 70px; left: 0; width: 100%; padding: 10px 0; background: #1a1a1a; box-shadow: 0 5px 5px rgba(0, 0, 0, 0.2);
+        }
+        nav ul.show { display: flex; }
+        nav ul li { padding: 10px 0; text-align: center; border-bottom: 1px solid #2a2a2a; }
+        nav ul li:last-child { border-bottom: none; }
+        nav ul li a { padding: 10px; display: block; font-size: 1.1em; }
+
+        .service-grid {
+             grid-template-columns: 1fr;
+             padding: 0 20px 40px 20px;
+        }
+
+        .footer-columns { flex-direction: column; gap: 20px; }
+        .footer-col { min-width: 100%; text-align: center; }
+        .footer-col h3 { border-bottom: none; }
+        .contact-info p { justify-content: center; }
+    }
+</style>
+</head>
+
+<body>
+<main>
+    <section class="services-hero">
+        <h1>Nos Domaines d'Expertise</h1>
+        <p>
+            NSC Engineering offre une gamme complète de services, de la conception initiale à la mise en œuvre finale. Nous assurons la fiabilité, la performance et la durabilité de vos projets.
+        </p>
+    </section>
+
+    <section>
+        <div class="container service-grid">
+            
+            <div class="service-card" id="civil">
+                <h2><i class="fas fa-city"></i> Ingénierie Civile</h2>
+                <p>
+                    Conception et réalisation d'infrastructures robustes et durables. Notre expertise garantit la sécurité et la conformité de vos ouvrages.
+                </p>
+                <ul>
+                    <li>Études structurelles et géotechniques</li>
+                    <li>Conception de ponts, barrages et routes</li>
+                    <li>Supervision et gestion de chantiers</li>
+                    <li>Réhabilitation et renforcement d'ouvrages</li>
+                </ul>
+                <a href="contact.html" class="btn-primary" style="margin-top: 20px;">Demander une Étude</a>
+            </div>
+
+            <div class="service-card" id="meca">
+                <h2><i class="fas fa-cogs"></i> Études Mécaniques</h2>
+                <p>
+                    De la modélisation 3D à la simulation, nous optimisons les performances, la fiabilité et la fabrication de vos systèmes mécaniques.
+                </p>
+                <ul>
+                    <li>Conception de machines spéciales</li>
+                    <li>Calculs par éléments finis (FEM/FEA)</li>
+                    <li>Analyse de fatigue et de stress thermique</li>
+                    <li>Prototypage rapide et essais fonctionnels</li>
+                </ul>
+                <a href="contact.html" class="btn-primary" style="margin-top: 20px;">Demander une Étude</a>
+            </div>
+
+            <div class="service-card" id="gestion">
+                <h2><i class="fas fa-project-diagram"></i> Gestion de Projet (EPCM)</h2>
+                <p>
+                    Nous assurons le succès de vos investissements industriels complexes en maîtrisant les délais, les coûts et la qualité du début à la fin.
+                </p>
+                <ul>
+                    <li>Planification et contrôle des coûts (Cost Control)</li>
+                    <li>Coordination des fournisseurs et des équipes</li>
+                    <li>Analyse des risques et conformité réglementaire</li>
+                    <li>Mise en service et réception des installations</li>
+                </ul>
+                <a href="contact.html" class="btn-primary" style="margin-top: 20px;">Discuter de votre Projet</a>
+            </div>
+
+            <div class="service-card" id="energie">
+                <h2><i class="fas fa-lightbulb"></i> Optimisation Énergétique</h2>
+                <p>
+                    Réduisez votre empreinte environnementale et vos coûts d'exploitation grâce à des solutions énergétiques innovantes et responsables.
+                </p>
+                <ul>
+                    <li>Audits et diagnostics énergétiques complets</li>
+                    <li>Intégration de sources d'énergie renouvelable</li>
+                    <li>Modélisation de l'efficacité thermique des bâtiments</li>
+                    <li>Systèmes de récupération et de gestion d'énergie</li>
+                </ul>
+                <a href="contact.html" class="btn-primary" style="margin-top: 20px;">Optimiser vos Coûts</a>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-columns">
+            
+            <div class="footer-col">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">À Propos de Nous</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Domaines Clés</h3>
+                <ul>
+                    <li><a href="#civil">Ingénierie Civile</a></li>
+                    <li><a href="#meca">Études Mécaniques</a></li>
+                    <li><a href="#gestion">Gestion de Projet</a></li>
+                    <li><a href="#energie">Optimisation Énergétique</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-info">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Pays : RDC</p>
+                <p><i class="fas fa-city"></i> Ville : Lubumbashi</p>
+                <p><i class="fas fa-phone"></i> Tél : +243 994 710 330</p>
+                <p><i class="fas fa-mobile-alt"></i> Tél : +243 825 037 067</p>
+                <p><i class="fas fa-envelope"></i> Email : <a href="mailto:christiansola75@gmail.com.com">christiansola75@gmail.com.com</a></p>
+                
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a> 
+                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>NSC Engineering</h3>
+                <p>
+                    Spécialistes en solutions d'ingénierie durables. Votre succès est notre priorité.
+                </p>
+            </div>
+
+        </div>
+        
+        <div class="footer-bottom">
+            &copy; <span id="current-year"></span> NSC Engineering | Tous droits réservés.
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Script pour mettre à jour l'année automatiquement
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Burger menu toggle
+    const burger = document.getElementById('burger');
+    const navLinks = document.getElementById('nav-links');
+
+    burger.addEventListener('click', () => {
+        navLinks.classList.toggle('show');
+    });
+
+    // Fermer le menu au clic sur un lien (mobile)
+    const links = navLinks.querySelectorAll('a');
+    links.forEach(link => {
+        link.addEventListener('click', () => {
+            if(window.innerWidth <= 768 && navLinks.classList.contains('show')) {
+                navLinks.classList.remove('show');
+            }
+        });
+    });
+</script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>

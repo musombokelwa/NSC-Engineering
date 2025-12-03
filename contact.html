@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <title>NSC Engineering - Contact</title>
+<style>
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {  
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+        line-height: 1.6; 
+        color: #333; 
+        padding-top: 80px; 
+        background-color: #1e413b;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        line-height:1.6; 
+        padding-top:80px; }
+a { 
+    text-decoration:none; 
+    color:inherit; }
+.container { 
+    width:90%; 
+    max-width:1200px; 
+    margin:auto; display:flex; 
+    justify-content:space-between; 
+    align-items:center; 
+    padding:15px 0; }
+
+.contact-section { padding:60px 0; text-align:center; }
+.contact-section h1 { 
+    font-size:2.5em; 
+    color:#1a1a1a; 
+    text-transform:uppercase;
+    margin-bottom:5px; }
+.contact-section h2 { 
+    font-size:1.2em; 
+    color:#180c0c; margin-bottom:40px; }
+.contact-flex { display:flex; justify-content:center; align-items:flex-start; gap:50px; flex-wrap:wrap; }
+
+.contact-info-card { 
+    background:#f8f8f8; padding:30px; border-radius:8px; max-width:350px; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+.contact-info-card p { font-size:1.1em; margin-bottom:20px; display:flex; align-items:center; }
+.contact-info-card i { color:#f39c12; margin-right:15px; font-size:1.5em; }
+
+.contact-form-wrapper { background:white; padding:30px; border-radius:8px; max-width:600px; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+.contact-form-wrapper form { display:flex; flex-direction:column; gap:15px; }
+.contact-form-wrapper input, .contact-form-wrapper textarea { width:100%; padding:12px; border:1px solid #ccc; border-radius:4px; font-size:1em; }
+.contact-form-wrapper button { background:#f39c12; color:#1a1a1a; padding:12px 25px; border:none; border-radius:5px; font-weight:bold; cursor:pointer; }
+.contact-form-wrapper button:hover { background:#e67e22; }
+
+footer { background:#1a1a1a; color:#ddd; padding:40px 0 20px; }
+.footer-columns { display:flex; justify-content:space-between; gap:30px; margin-bottom:30px; }
+.footer-col h3 { color:#f39c12; margin-bottom:15px; text-transform:uppercase; border-bottom:2px solid #333; padding-bottom:5px; }
+.footer-col a { color:#ccc; transition:0.3s; }
+.footer-col a:hover { color:#f39c12; }
+.social-links { display:flex; gap:15px; margin-top:15px; }
+.footer-bottom { text-align:center; padding-top:20px; border-top:1px solid #333; color:#999; }
+
+
+@media(max-width:768px) {
+    .burger { display:flex; }
+    nav ul { display:none; flex-direction:column; width:100%; background:#1a1a1a; padding:10px 0; position:absolute; top:70px; left:0; }
+    nav ul.show { display:flex; }
+    .contact-flex { flex-direction:column; gap:30px; }
+}
+.pro-contact{
+    padding:60px 20px;
+    max-width:1200px;
+    margin:auto;
+    font-family:'Segoe UI';}
+.title{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:10px;
+    color: #f39c12;
+    font-weight:700;
+    text-transform:uppercase;}
+.subtitle{
+    text-align:
+    center;
+    font-size:18px;
+ color: #ffffff;
+    margin-bottom:50px;}
+.contact-pro{
+    display:flex;
+    gap:50px;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:flex-start;}
+.pro-form{
+    flex:1;min-width:300px;
+    max-width:450px;
+    background:rgba(93, 138, 141, 0.685);
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    display:flex;
+    flex-direction:column;
+    gap:15px;}
+.pro-form input,.pro-form textarea{
+    padding:12px;
+    border:1px solid #3d2d2d;
+    border-radius:6px;
+    font-size:15px;}
+.pro-form textarea{
+    resize:none;
+    max-height:50vh;}
+.pro-form button
+{padding:14px;
+    background:#315d63;
+    color:rgb(153, 148, 148);
+    border:none;
+    border-radius:6px;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;}
+.pro-form button:hover{
+    background:#999897;}
+.pro-text{
+    flex:1;
+    min-width:
+    300px;max-width:
+    450px;
+    padding:20px;}
+.pro-text h3{
+    font-size:
+    26px;
+    margin-bottom:15px;
+    color: #f39c12;
+    }
+.pro-text p{
+    font-size:16px;
+    color: #ffffff;
+    line-height:1.7;}
+@media(
+    max-width:768px){
+        .contact-pro{
+            flex-direction:column;}}
+</style>
+</head>
+<body>
+    <main class="pro-contact">
+    <h1 class="title">Nous Contacter</h1>
+    <h2 class="subtitle">Nous sommes à votre service h/24 pour discuter de vos projets</h2>
+
+    <div class="contact-pro">
+        <form class="pro-form" action="mailto:christiansola75@gmail.com" method="POST" enctype="text/plain">
+            <label>Nom complet</label>
+            <input type="text" required placeholder="entre votre nom">
+
+            <label>Email</label>
+            <input type="email" required value="@gmail.com">
+
+            <label>Message</label>
+            <textarea rows="6" required placeholder="entre votre Demander"></textarea>
+
+            <button>Envoyer</button>
+        </form>
+
+        <div class="pro-text">
+            <h3>Parlez-nous de vous</h3>
+            <p>Décrivez votre projet, vos besoins ou vos idées. Nous vous répondrons dans les plus brefs délais.</p>
+        </div>
+    </div>
+</main>
+
+    <footer style="margin-top:50px; padding:20px; text-align:center; background:#111; color:white; font-size:14px;">
+        &copy; 2025 NSC Engineering — Tous droits réservés.
+    </footer>
+</body>
+</html>

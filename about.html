@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>À propos — NSC Group Engineering</title>
+  <meta name="description" content="NSC Group Engineering — Génie civil & électrique : conception, réalisation et maintenance d'infrastructures modernes." />
+  <style>
+    :root{
+      --accent:#0055ff;
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --text:#0d2336;
+      --muted:#62707a;
+      --radius:14px;
+      --max-width:1100px;
+      --gap:20px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);line-height:1.6}
+    .wrap{max-width:var(--max-width);margin:36px auto;padding:28px}
+
+    header{margin-bottom:18px;text-align:left}
+    header h1{font-size:34px;margin:0 0 6px;font-weight:800}
+    header p{color:var(--muted);margin:0;font-size:15px}
+
+    .about-card{background:var(--card);padding:22px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(10,20,40,0.06);margin-top:18px}
+    .bio{display:flex;gap:18px;align-items:flex-start}
+    .avatar{width:140px;height:140px;border-radius:12px;background:linear-gradient(180deg,#e6f1ff,#ffffff);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--accent);font-size:20px}
+    .bio-text{flex:1}
+    .bio-text h3{margin:0 0 6px;font-size:20px}
+    .bio-text p{margin:8px 0;color:var(--muted)}
+
+    .services{display:grid;grid-template-columns:1fr;gap:18px;margin-top:20px}
+    .service{display:grid;grid-template-columns:1fr 320px;gap:18px;background:var(--card);padding:18px;border-radius:12px;align-items:center;box-shadow:0 6px 18px rgba(10,20,40,0.04)}
+    .service .left h4{margin:0 0 8px;font-size:18px}
+    .service .left p{margin:0;color:var(--muted)}
+    .service img{width:100%;height:200px;border-radius:10px;object-fit:cover}
+
+    @media(max-width:860px){
+      .service{grid-template-columns:1fr;}
+      .service img{height:160px}
+      .bio{flex-direction:column;align-items:center;text-align:center}
+      .bio-text p{font-size:15px}
+    }
+
+    .fade-in{opacity:0;transform:translateY(8px);animation:fadeIn 0.6s ease forwards}
+    @keyframes fadeIn{to{opacity:1;transform:none}}
+
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>NSC Engineering</h1>
+      <p> Solutions modernes, conformes aux normes et adaptées aux besoins locaux.</p>
+    </header>
+
+    <div class="about-card fade-in">
+      <div class="bio">
+        <div class="avatar">NSC Engineering</div>
+        <div class="bio-text">
+          <h3>Qui nous sommes</h3>
+        
+          <p>NSC Group Engineering (Nouvelle Science Groupe d'Ingénierie) est une entreprise spécialisée dans la conception, la réalisation et la maintenance d'infrastructures. Nous intervenons principalement en génie civil et en génie électrique, avec une approche qui combine savoir-faire technique, respect des normes et sens de l'innovation.</p>
+
+          <h3 style="margin-top:12px">Biographie détaillée</h3>
+          
+          <p>Notre fondateur est ingénieur civil diplômé de l'Université de Lubumbashi (UNILU), École Supérieure des Ingénieurs Industriels (ESI). Fort d'une expérience opérationnelle commencée en 2020, il a contribué à divers projets de construction et de réhabilitation d'ouvrages publics et privés (maisons, petites infrastructures routières, installations électriques industrielles et tertiaires).</p>
+
+          <p>Depuis 2020, l'équipe a développé des compétences dans les études de sol, le dimensionnement structurel, la modélisation 3D des ouvrages et la supervision technique sur chantier. La création officielle de la société date de <strong>novembre 2025</strong>, moment où nous avons structuré notre offre autour de trois axes prioritaires : qualité, économie et rapidité d'exécution.</p>
+
+          <p>Nous mettons un point d'honneur à transmettre une démarche rigoureuse : étude préalable, choix des matériaux, contrôle qualité continu et respect des normes locales et internationales applicables.</p>
+        </div>
+      </div>
+
+      <div class="services">
+        <div class="service">
+          <div class="left">
+            <h4>Conception &amp; Modélisation</h4>
+            <p>Élaboration complète des plans d’exécution, création de modèles 3D détaillés, simulations structurelles avancées et optimisation des matériaux afin de garantir des ouvrages à la fois sûrs, durables et économiquement avantageux.</p>
+          </div>
+          <img src="6.jpg" alt="Conception & Modélisation">
+        </div>
+
+        <div class="service">
+          <div class="left">
+            <h4>Conseils techniques</h4>
+            <p>Assistance professionnelle dès la phase d’avant-projet, analyse approfondie des contraintes et des coûts, études de faisabilité complètes ainsi que formulation de recommandations techniques conformes aux normes et réalités du terrain.</p>
+          </div>
+          <img src="1.jpg" alt="Conseils techniques">
+        </div>
+
+        <div class="service">
+          <div class="left">
+            <h4>Implantation &amp; Terrassement</h4>
+            <p>Repérage topographique détaillé, nivellement rigoureux, préparation optimale du sol, délimitation précise des axes et implantation fiable permettant d’assurer une fondation solide et durable pour tous types d’ouvrages.</p>
+          </div>
+          <img src="3.jpg" alt="Implantation & Terrassement">
+        </div>
+
+        <div class="service">
+          <div class="left">
+            <h4>Maçonnerie, Coffrage &amp; Ferraillage</h4>
+            <p>Construction professionnelle des structures porteuses, conception et installation de coffrages de haute précision, disposition correcte des armatures selon les normes et coulage contrôlé du béton pour une résistance optimale.</p>
+          </div>
+          <img src="2.jpg" alt="Maçonnerie, Coffrage & Ferraillage">
+        </div>
+
+        <div class="service">
+          <div class="left">
+            <h4>Toiture, Plafonnage &amp; Finitions</h4>
+            <p>Installation experte des systèmes de couverture, isolation thermique et acoustique avancée, réalisation de plafonds soignés ainsi que finitions de haute qualité garantissant esthétisme, confort et longévité.</p>
+          </div>
+          <img src="9.jpg" alt="Toiture, Plafonnage & Finitions">
+        </div>
+
+        <div class="service">
+          <div class="left">
+            <h4>Peinture &amp; Revêtements</h4>
+            <p>Sélection des peintures et revêtements selon les contraintes climatiques et techniques, préparation méthodique des surfaces, application professionnelle en plusieurs couches et vérification d’adhérence pour assurer une finition durable.</p>
+          </div>
+          <img src="6.jpg" alt="Peinture & Revêtements">
+        </div>
+
+        <div class="service">
+          <div class="left">
+            <h4>Carrelage &amp; Aménagement intérieur</h4>
+            <p>Installation de carrelages et sols techniques avec précision millimétrique, optimisation des espaces intérieurs, choix de matériaux modernes et aménagement sur mesure alliant esthétique, praticité et durabilité.</p>
+          </div>
+          <img src="100.jpg" alt="Carrelage & Aménagement intérieur">
+        </div>
+
+        <div class="service">
+          <div class="left">
+            <h4>Installation &amp; Maintenance électrique</h4>
+            <p>Réalisation complète des études électriques, conception de schémas de distribution, installation sécurisée des réseaux, mise en conformité aux normes internationales et maintenance préventive avancée pour garantir la fiabilité du système.</p>
+          </div>
+          <img src="7.jpg" alt="Installation & Maintenance électrique">
+        </div>
+
+        <div class="service">
+          <div class="left">
+            <h4>Suivi de chantier et Réception</h4>
+            <p>Supervision rigoureuse du chantier, contrôles qualité réguliers, tests structurels spécialisés, organisation de la réception d’ouvrage et élaboration complète des dossiers techniques pour assurer une conformité totale.</p>
+          </div>
+          <img src="5.jpg" alt="Suivi de chantier & Réception">
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      © NSC  Engineering | Création officielle : novembre 2025
+    </footer>
+  </div>
+</body>
+</html>
