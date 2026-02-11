@@ -1,8 +1,9 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" ="width=device-width, initial-scale=1.0">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMD/CDT8xIzQCE/zUDAp/aUfK+E/Fw54dO52q5B0h6f3E1r6B8gB6wL7R6XjB2+g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <link rel="icon" href="nsc.png" type="image/x-icon">
 <title>NSC Engineering - Accueil</title>
@@ -31,48 +32,54 @@
 
     /* --- Navbar --- */
     header {
-        background-color: #1a1a1a;
+        background: linear-gradient(to right, #1a1a1a, #2a1a1a);
         color: white;
         position: fixed;
         width: 100%;
         top: 0;
         z-index: 1000;
-        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
     }
 
     /* Logo */
     .logo {
         display: flex;
         align-items: center;
-        font-size: 24px;
-        font-weight: 700;
+        font-size: 18px;
+        font-weight: 800;
         color: #f39c12;
         text-transform: uppercase;
-        letter-spacing: 1px;
+        letter-spacing: 2px;
     }
     .logo img {
-        height: 40px; 
+        height: 45px; 
         width: auto;
-        margin-right: 10px;
-        border-radius:20px;
+        margin-right: 12px;
+        border-radius: 50%;
+        box-shadow: 0 2px 8px rgba(243, 156, 18, 0.3);
     }
 
     /* Menu de navigation (Desktop) */
     nav ul {
         list-style: none;
         display: flex;
-        gap: 30px;
+        gap: 35px;
         padding: 0;
         margin: 0;
     }
     nav ul li a { 
         color: white; 
         font-weight: 600; 
-        padding: 10px 0;
-        transition: color 0.3s; 
+        padding: 8px 12px;
+        transition: all 0.3s ease;
+        border-bottom: 2px solid transparent;
+        text-transform: uppercase;
+        font-size: 0.9em;
+        letter-spacing: 0.5px;
     }
     nav ul li a:hover {
-         color: #f39c12;
+        color: #f39c12;
+        border-bottom: 2px solid #f39c12;
     }
 
     /* Burger menu */
@@ -87,11 +94,11 @@
         width: 25px; 
         height: 3px; 
         background: white;
-        margin: 4px 0; 
+        margin: 5px 0; 
         transition: all 0.3s ease;
     }
 
-    /* --- Sections principales --- */
+    /* --- Sections principales (Styles non modifiés ici) --- */
     section {
         padding: 60px 0;
         text-align: center;
@@ -99,38 +106,51 @@
 
     /* Section Hero */
     .hero {
-        background: url('hero-background.jpg') no-repeat center center/cover;
-        min-height: 50vh;
+        background: linear-gradient(135deg, #2c3e50 0%, #1a1a1a 100%);
+        min-height: 55vh;
         display: flex;
         flex-direction: column;
         justify-content: center;
         align-items: center;
         color: white;
-        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
-        padding: 80px 20px;
-        background-color: #2c3e50;
+        text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+        padding: 100px 20px;
+        border-bottom: 4px solid #f39c12;
     }
     .hero h1 {
-        font-size: 3.5em;
-        margin-bottom: 15px;
+        font-size: 3.8em;
+        margin-bottom: 20px;
         color: #f39c12;
         text-transform: uppercase;
+        font-weight: 800;
+        letter-spacing: 2px;
     }
     .hero p {
-        font-size: 1.2em;
+        font-size: 1.25em;
         max-width: 700px;
-        margin-bottom: 30px;
+        margin-bottom: 35px;
+        line-height: 1.8;
+        font-weight: 300;
     }
     .btn-primary {
-        background-color: #f39c12;
+        background: linear-gradient(135deg, #f39c12, #e67e22);
         color: #1a1a1a;
-        padding: 12px 25px;
-        border-radius: 5px;
-        font-weight: bold;
-        transition: background-color 0.3s;
+        padding: 13px 30px;
+        border-radius: 25px;
+        font-weight: 700;
+        transition: all 0.3s ease;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 0.9em;
+        box-shadow: 0 4px 12px rgba(243, 156, 18, 0.3);
+        border: none;
+        cursor: pointer;
+        display: inline-block;
     }
     .btn-primary:hover {
-        background-color: #e67e22;
+        background: linear-gradient(135deg, #e67e22, #f39c12);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(243, 156, 18, 0.4);
     }
 
     /* Section Qui sommes-nous & Biographie */
@@ -147,11 +167,17 @@
     .about-card, .bio-card {
         background-color: white;
         padding: 40px;
-        border-radius: 8px;
-        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
         text-align: left;
         flex: 1 1 45%;
         min-width: 300px;
+        transition: all 0.3s ease;
+        border: 1px solid rgba(243, 156, 18, 0.1);
+    }
+    .about-card:hover, .bio-card:hover {
+        box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+        transform: translateY(-5px);
     }
     .card-image-left {
         display: flex;
@@ -162,7 +188,12 @@
         width: 40%;
         max-height: 300px;
         object-fit: cover;
-        border-radius: 6px;
+        border-radius: 50%;
+        border: 5px solid #f39c12;
+        box-shadow: 0 6px 20px rgba(243, 156, 18, 0.3);
+        padding: 8px;
+        background-color: white;
+        aspect-ratio: 1;
     }
     .card-content-text {
         width: 60%;
@@ -170,17 +201,21 @@
     .about-card h2, .bio-card h2 {
         color: #1a1a1a;
         margin-bottom: 15px;
-        border-bottom: 2px solid #f39c12;
-        padding-bottom: 5px;
+        border-bottom: 3px solid #f39c12;
+        padding-bottom: 10px;
         display: inline-block;
+        font-weight: 700;
+        font-size: 1.5em;
+        letter-spacing: 0.5px;
     }
-
+    
     /* --- Footer Professionnel --- */
     footer {
-        background-color: #1a1a1a;
-        color: #ddd;
-        padding: 40px 0 20px 0;
-        font-size: 0.9em;
+        background: linear-gradient(135deg, #1a1a1a 0%, #2a1a1a 100%);
+        color: #aaa;
+        padding: 60px 0 30px 0;
+        font-size: 0.95em;
+        border-top: 3px solid #f39c12;
     }
     footer .container {
         align-items: flex-start; 
@@ -189,72 +224,149 @@
     .footer-columns {
         display: flex;
         justify-content: space-between;
-        gap: 30px;
+        gap: 40px;
         width: 100%;
-        margin-bottom: 30px;
+        margin-bottom: 40px;
     }
     .footer-col {
         flex: 1;
-        min-width: 180px; 
+        min-width: 200px; 
     }
     .footer-col h3 {
         color: #f39c12;
-        font-size: 1.2em;
-        margin-bottom: 15px;
+        font-size: 1.1em;
+        margin-bottom: 20px;
         text-transform: uppercase;
-        border-bottom: 2px solid #333;
-        padding-bottom: 5px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        border-bottom: 2px solid #f39c12;
+        padding-bottom: 10px;
     }
     .footer-col ul {
         list-style: none;
         padding: 0;
     }
     .footer-col ul li {
-        margin-bottom: 10px;
+        margin-bottom: 12px;
+        line-height: 1.8;
     }
     .footer-col a {
-        color: #ccc;
-        transition: color 0.3s;
+        color: #aaa;
+        transition: all 0.3s ease;
+        position: relative;
     }
     .footer-col a:hover {
         color: #f39c12;
+        padding-left: 5px;
     }
     .contact-info p {
-        margin-bottom: 10px;
+        margin-bottom: 12px;
         display: flex;
         align-items: center;
+        line-height: 1.8;
+        color: #aaa;
     }
     .contact-info i {
-        margin-right: 10px;
+        margin-right: 12px;
         color: #f39c12;
+        font-size: 1.1em;
+        width: 20px;
+        text-align: center;
+    }
+    .contact-icons {
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+        margin-top: 15px;
+    }
+    .contact-icons a {
+        font-size: 2.2em;
+        width: 62px;
+        height: 62px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        background: linear-gradient(135deg, rgba(243, 156, 18, 0.25), rgba(243, 156, 18, 0.1));
+        border: 3px solid #f39c12;
+        color: #f39c12;
+        transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        position: relative;
+        box-shadow: 0 4px 12px rgba(243, 156, 18, 0.2);
+    }
+    .contact-icons a:hover {
+        background: linear-gradient(135deg, #f39c12, #e67e22);
+        color: #1a1a1a;
+        transform: translateY(-6px) scale(1.15);
+        box-shadow: 0 8px 25px rgba(243, 156, 18, 0.5);
+        border-color: #e67e22;
+    }
+    .contact-icons a::after {
+        content: attr(title);
+        position: absolute;
+        bottom: -45px;
+        left: 50%;
+        transform: translateX(-50%);
+        background-color: #f39c12;
+        color: #1a1a1a;
+        padding: 8px 12px;
+        border-radius: 6px;
+        font-size: 0.65em;
+        white-space: nowrap;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+        z-index: 10;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+    }
+    .contact-icons a:hover::after {
+        opacity: 1;
     }
     .social-links {
-        margin-top: 15px;
+        margin-top: 25px;
         display: flex;
-        gap: 15px;
+        gap: 12px;
     }
     .social-links a {
         color: white;
-        font-size: 1.5em;
-        transition: color 0.3s;
+        font-size: 1.3em;
+        width: 44px;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        background-color: rgba(243, 156, 18, 0.15);
+        transition: all 0.3s ease;
+        border: 2px solid #f39c12;
     }
     .social-links a:hover {
-        color: #f39c12;
+        color: #1a1a1a;
+        background-color: #f39c12;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(243, 156, 18, 0.3);
     }
     .footer-bottom {
         text-align: center;
         width: 100%;
-        padding-top: 20px;
-        border-top: 1px solid #333;
-        color: #999;
+        padding-top: 25px;
+        border-top: 1px solid #444;
+        color: #888;
+        font-size: 0.9em;
+        letter-spacing: 0.5px;
     }
-
-    /* ================= MOBILE RESPONSIVE ================= */
     @media (max-width: 768px) {
+        
+       
         .burger { display: flex; }
+
         nav ul {
             display: none;
             flex-direction: column;
+            
+      
             position: absolute;
             top: 70px;
             left: 0;
@@ -263,39 +375,94 @@
             background: #1a1a1a;
             box-shadow: 0 5px 5px rgba(0, 0, 0, 0.2);
         }
-        nav ul.show { display: flex; }
+        nav ul.show { 
+            display: flex; 
+        }
+
+        /* Styles des liens du menu mobile */
         nav ul li {
             padding: 10px 0;
             text-align: center;
-            border-bottom: 1px solid #2a2a2a;
+            border-bottom: 1px solid #2a2a2a; /* Ligne de séparation */
         }
-        nav ul li:last-child { border-bottom: none; }
-        nav ul li a { padding: 10px; display: block; font-size: 1.1em; }
+        nav ul li:last-child {
+            border-bottom: none;
+        }
+        nav ul li a {
+            padding: 10px;
+            display: block;
+            font-size: 1.1em;
+        }
 
-        .container { padding: 10px 5%; }
-        .hero h1 { font-size: 2.5em; }
-        .hero p { font-size: 1em; }
-        .card-flex { flex-direction: column; gap: 20px; }
-        .about-card, .bio-card { min-width: 100%; }
-        .card-image-left { flex-direction: column; text-align: center; }
-        .card-image-left img, .card-content-text { width: 100%; }
-        .card-image-left img { margin-bottom: 20px; }
-        .footer-columns { flex-direction: column; gap: 20px; }
-        .footer-col { min-width: 100%; text-align: center; }
-        .footer-col h3 { border-bottom: none; }
-        .contact-info p { justify-content: center; }
-        /* Bio-card : forcer colonne pour mobile */
-        .bio-card { flex-direction: column !important; text-align: center; }
+        /* Styles pour les autres sections */
+        .container { 
+            padding: 10px 5%; }
+        .hero h1 { 
+            font-size: 2.5em; }
+        .hero p { 
+            font-size: 1em; }
+        .card-flex { 
+            flex-direction: column; 
+            gap: 20px; }
+        .about-card, .bio-card { 
+            min-width: 100%; }
+        .card-image-left { 
+            flex-direction: column; 
+            text-align: center; }
+        .card-image-left img, .card-content-text { 
+            width: 100%; }
+        .card-image-left img {
+             margin-bottom: 20px; }
+        .footer-columns { 
+            flex-direction: column; 
+            gap: 20px; }
+        .footer-col { 
+            min-width: 100%; 
+            text-align: center; }
+        .footer-col h3 { 
+            border-bottom: none; }
+        .contact-info p { 
+            justify-content: center; }
     }
+    /* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 768px) {
+    /* Les cartes passent en colonne pour que le texte ne déborde plus */
+    .card-flex { 
+        flex-direction: column; 
+        gap: 20px; 
+    }
+
+    /* Chaque carte prend toute la largeur */
+    .about-card, .bio-card { 
+        min-width: 100%; 
+    }
+
+    /* Pour que la deuxième carte (bio-card) ne déborde pas */
+    .bio-card {
+        flex-direction: column !important; /* forcer la colonne */
+        text-align: center;
+    }
+
+    /* Les images et textes à l’intérieur prennent 100% */
+    .card-image-left img, .card-content-text {
+        width: 100%;
+    }
+
+    .card-image-left img {
+        margin-bottom: 20px; /* espace entre image et texte */
+    }
+}
+
 </style>
 </head>
 
 <body>
+
 <header>
     <div class="container">
         <div class="logo">
             <img src="nsc.png" alt=""> 
-            bienvenue chez NSC Engineering
+          bienvenue chez  NSC Engineering
         </div>
         <nav>
             <ul id="nav-links">
@@ -319,12 +486,12 @@
         <p>Votre partenaire de confiance pour la conception, 
             la réalisation et l'optimisation de vos projets 
             industriels et d'infrastructures.</p>
-        <a href="services.html" class="btn-primary">Découvrir nos Services</a>
+        <a href="services.html" class="btn-primary">Découvrir
+             nos Services</a>
     </section>
 
     <section class="about-section">
         <div class="container card-flex">
-            <!-- Carte Qui sommes-nous -->
             <div class="about-card card-image-left">
                  <img src="1.jpg" alt="Équipe d'ingénieurs au travail">
                 <div class="card-content-text">
@@ -338,11 +505,10 @@
                 </div>
             </div>
 
-            <!-- Carte Notre Histoire -->
-            <div class="bio-card card-image-left">
+            <div class="bio-card card-image-left" style="flex-direction: row-reverse;">
                  <img src="3.jpg" alt="L'Étincelle Collective ">
                  <div class="card-content-text">
-                    <h2>Notre Histoire</h2>
+                    <h2> Notre Histoire</h2>
                     <p>
                         L'idée de NSC Engineering est née d'une frustration : l'ingénierie se concentrait trop 
                         sur le coût au détriment de la durabilité. 
@@ -364,6 +530,7 @@
 <footer>
     <div class="container">
         <div class="footer-columns">
+            
             <div class="footer-col">
                 <h3>Navigation</h3>
                 <ul>
@@ -386,16 +553,16 @@
 
             <div class="footer-col contact-info">
                 <h3>Contact</h3>
-                <p><i class="fas fa-map-marker-alt"></i> Pays : RDC</p>
-                <p><i class="fas fa-city"></i> Ville : Lubumbashi</p>
-                <p><i class="fas fa-phone"></i> Tél : +243 994 710 330</p>
-                <p><i class="fas fa-mobile-alt"></i> Tél : +243 825 037 067</p>
-                <p><i class="fas fa-envelope"></i> Email : <a href="mailto:christiansola75@gmail.com"> christiansola75@gmail.om</a></p>
+                <div class="contact-icons">
+                    <a href="#" aria-label="Pays : RDC" title="Pays : RDC"><i class="fas fa-map-marker-alt"></i></a>
+                    <a href="#" aria-label="Ville : Lubumbashi" title="Ville : Lubumbashi"><i class="fas fa-city"></i></a>
+                    <a href="https://wa.me/243994710330" aria-label="WhatsApp" title="+243 994 710 330" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="tel:+243825037067" aria-label="Téléphone" title="+243 825 037 067"><i class="fas fa-mobile-alt"></i></a>
+                    <a href="mailto:christiansola75@gmail.com" aria-label="Email" title="christiansola75@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
                 
                 <div class="social-links">
-                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a> 
-                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
-                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                   
                 </div>
             </div>
             
@@ -408,6 +575,7 @@
                     <li style="margin-top: 20px;"><a href="#">Mentions Légales</a></li>
                 </ul>
             </div>
+
         </div>
         
         <div class="footer-bottom">
@@ -417,8 +585,10 @@
 </footer>
 
 <script>
+    // Script pour mettre à jour l'année automatiquement
     document.getElementById('current-year').textContent = new Date().getFullYear();
 
+    // Burger menu toggle
     const burger = document.getElementById('burger');
     const navLinks = document.getElementById('nav-links');
 
@@ -426,6 +596,7 @@
         navLinks.classList.toggle('show');
     });
 
+    // Fermer le menu au clic sur un lien (mobile)
     const links = navLinks.querySelectorAll('a');
     links.forEach(link => {
         link.addEventListener('click', () => {
